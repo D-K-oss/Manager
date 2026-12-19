@@ -1,5 +1,7 @@
 # Manager
 
+<img width="400" height="400" alt="Gemini_Generated_Image_3b5445450505d5ff" src="https://github.com/user-attachments/assets/a8362cea-a308-409a-8f13-9332f5c94603" />
+
 <a href="https://github.com/D-K-oss/AstraSDK"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D-K-oss/AstraSDK/main/brand/badge-dark.png"><img alt="Built with Astra SDK" src="https://raw.githubusercontent.com/D-K-oss/AstraSDK/main/brand/badge-light.png" height="34"></picture></a>
 
 A family of small console tools for Windows and, later, [Astra-OS](https://github.com/D-K-oss/Astra-OS), built on [Astra SDK](https://github.com/D-K-oss/AstraSDK). Each tool is one executable with no C runtime that calls only the tier 0 Windows functions. Status: first version of five tools.
